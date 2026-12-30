@@ -24,7 +24,7 @@ All the code is in [`analysis.ipynb`](analysis.ipynb).
 
 **Recall** is the share of customers who left that the model found. Logistic regression finds more of them, so it is the better model here.
 
-![Reasons to stay and leave](images/churn_drivers.png)
+![Reasons to stay and leave](Images/churn_drivers.png)
 
 ## Key findings
 
